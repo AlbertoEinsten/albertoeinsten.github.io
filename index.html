@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha To-Do List M3</title>
+    <!-- Google Fonts & Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <span>Minhas Tarefas (M3)</span>
+        <div id="network-status">Online</div>
+    </header>
+
+    <div class="actions-bar">
+        <button class="action-btn" onclick="readTasksVoice()">Ouvir Tarefas 🔊</button>
+        <button class="action-btn" onclick="requestNotificationPermission()">Ativar Notificações 🔔</button>
+    </div>
+
+    <main id="task-list-container">
+        <!-- As tarefas entram aqui via JavaScript -->
+    </main>
+
+    <!-- Botão Flutuante para Adicionar Tarefa -->
+    <button class="fab" onclick="addNewTask()">
+        <span class="material-symbols-outlined">add</span>
+    </button>
+
+    <!-- Link para o arquivo JavaScript externo -->
+    <script src="app.js"></script>
+</body>
+</html>
